@@ -1,0 +1,51 @@
+﻿@model List<Employee>
+
+<div class="container flex-grow-1 d-flex flex-column">
+    <div class="d-flex justify-content-between my-4" >
+        <h3>All Employees</h3>
+        <a class="btn btn-primary fw-medium" asp-controller="CET" asp-action="Create" >Create</a>
+    </div>
+    <div>
+        <table class="table table-bordered table-striped table-hover" >
+            <thead>
+                <tr>
+                    <th class="fw-medium" >Id</th>
+                    <th class="fw-medium" >Name</th>
+                    <th class="fw-medium" >Company</th>
+                    <th class="fw-medium" >Career Level</th>
+                    <th class="fw-medium" >Experience</th>
+                    <th class="fw-medium" >Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @if(!Model.Any())
+                {
+                    <tr>
+                        <td colspan="6" class="text-center" >No employees found.</td>
+                    </tr>
+                }
+
+                else
+                {
+                    foreach(var employee in Model)
+                    {
+                        <tr>
+                            <td>@employee.EmployeeId</td>
+                            <td>@employee.FullName</td>
+                            <td>@employee.Company</td>
+                            <td>@employee.CareerLevel</td>
+                            <td>@employee.Experience</td>
+                            <td>
+                                <div class="d-flex align-items-center gap-2">
+                                    <a class="btn btn-success btn-sm fw-medium" asp-controller="CET" asp-action="Details" asp-route-id="@employee.EmployeeId" >Details</a>
+                                    <a class="btn btn-warning btn-sm fw-medium" asp-controller="CET" asp-action="Edit" asp-route-id="@employee.EmployeeId" >Edit</a>
+                                    <a class="btn btn-danger btn-sm fw-medium" asp-controller="CET" asp-action="Delete" asp-route-id="@employee.EmployeeId" >Delete</a>
+                                </div>
+                            </td>
+                        </tr>
+                    }
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

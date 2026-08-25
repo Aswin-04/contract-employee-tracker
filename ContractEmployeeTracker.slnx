@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CETApi/CETApi.csproj" Id="0e31beef-c55e-4ecc-b4e7-0836e47c10b7" />
+  <Project Path="CETApp/CETApp.csproj" />
+  <Project Path="CETPortal/CETPortal.csproj" Id="86d3661a-9a7c-46e5-97d5-d9bc7b71519f" />
+  <Project Path="DataAccess/DataAccess.csproj" />
+</Solution>

@@ -1,0 +1,99 @@
+﻿@model EmployeeViewModel
+
+<div class="container flex-grow-1 d-flex flex-column">
+    <div class="row my-4 flex-grow-1 justify-content-center align-items-center">
+        <div class="col-md-6">
+
+            <div class="card shadow">
+
+                <form asp-action="Edit"
+                      asp-route-id="@Model.EmployeeId"
+                      method="post"
+                      class="card-body p-4">
+
+                    <h3 class="text-center mb-3">Edit Employee</h3>
+
+                    <div asp-validation-summary="ModelOnly"
+                         class="text-danger small"></div>
+
+                    <input asp-for="EmployeeId" type="hidden" />
+
+                    <div class="mt-3">
+                        <label asp-for="FullName" class="form-label fw-medium"></label>
+                        <input asp-for="FullName" class="form-control" />
+                        <span asp-validation-for="FullName" class="text-danger small"></span>
+                    </div>
+
+                    <div class="mt-3">
+                        <label asp-for="Address" class="form-label fw-medium"></label>
+                        <input asp-for="Address" class="form-control" />
+                        <span asp-validation-for="Address" class="text-danger small"></span>
+                    </div>
+
+                    <div class="mt-3">
+                        <label asp-for="Phone" class="form-label fw-medium"></label>
+                        <input asp-for="Phone" class="form-control" />
+                        <span asp-validation-for="Phone" class="text-danger small"></span>
+                    </div>
+
+                    <div class="mt-3">
+                        <label asp-for="Company" class="form-label fw-medium"></label>
+                        <input asp-for="Company" class="form-control" />
+                        <span asp-validation-for="Company" class="text-danger small"></span>
+                    </div>
+
+                    <div class="mt-3">
+                        <label asp-for="JoinDate" class="form-label fw-medium"></label>
+                        <input asp-for="JoinDate" class="form-control" />
+                        <span asp-validation-for="JoinDate" class="text-danger small"></span>
+                    </div>
+
+                    <div class="mt-3">
+                        <label asp-for="Experience" class="form-label fw-medium"></label>
+                        <input asp-for="Experience" class="form-control" />
+                        <span asp-validation-for="Experience" class="text-danger small"></span>
+                    </div>
+
+                    <div class="mt-3">
+                        <label asp-for="CareerLevel" class="form-label fw-medium"></label>
+                        <input asp-for="CareerLevel" class="form-control" />
+                        <span asp-validation-for="CareerLevel" class="text-danger small"></span>
+                    </div>
+
+                    <div class="mt-3">
+                        <label asp-for="Skill" class="form-label fw-medium"></label>
+                        <input asp-for="Skill" class="form-control" />
+                        <span asp-validation-for="Skill" class="text-danger small"></span>
+                    </div>
+
+                    <div class="mt-3">
+                        <label asp-for="OffShoreStartDate" class="form-label fw-medium"></label>
+                        <input asp-for="OffShoreStartDate" class="form-control" />
+                        <span asp-validation-for="OffShoreStartDate" class="text-danger small"></span>
+                    </div>
+
+                    <div class="mt-3 mb-4">
+                        <label asp-for="OffShoreEndDate" class="form-label fw-medium"></label>
+                        <input asp-for="OffShoreEndDate" class="form-control" />
+                        <span asp-validation-for="OffShoreEndDate" class="text-danger small"></span>
+                    </div>
+
+                    <div class="d-flex gap-2">
+                        <button type="submit"
+                                class="btn btn-warning flex-grow-1">
+                            Save Changes
+                        </button>
+
+                        <a asp-action="Index"
+                           class="btn btn-outline-danger flex-grow-1">
+                            Cancel
+                        </a>
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+    </div>
+</div>

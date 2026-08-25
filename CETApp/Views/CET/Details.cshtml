@@ -1,0 +1,85 @@
+﻿@model EmployeeViewModel
+
+<div class="container py-4">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card shadow">
+
+                <div class="card-header">
+                    <h3 class="mb-0">Employee Details</h3>
+                </div>
+
+                <div class="card-body">
+
+                    <div class="row mb-3">
+                        <div class="col-sm-4 fw-semibold">Employee Id</div>
+                        <div class="col-sm-8">@Model.EmployeeId</div>
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col-sm-4 fw-semibold">Full Name</div>
+                        <div class="col-sm-8">@Model.FullName</div>
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col-sm-4 fw-semibold">Address</div>
+                        <div class="col-sm-8">@Model.Address</div>
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col-sm-4 fw-semibold">Phone</div>
+                        <div class="col-sm-8">@Model.Phone</div>
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col-sm-4 fw-semibold">Company</div>
+                        <div class="col-sm-8">@Model.Company</div>
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col-sm-4 fw-semibold">Join Date</div>
+                        <div class="col-sm-8">@Model.JoinDate.ToString("dd-MMM-yyyy")</div>
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col-sm-4 fw-semibold">Experience</div>
+                        <div class="col-sm-8">@Model.Experience Years</div>
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col-sm-4 fw-semibold">Career Level</div>
+                        <div class="col-sm-8">@Model.CareerLevel</div>
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col-sm-4 fw-semibold">Skill</div>
+                        <div class="col-sm-8">@Model.Skill</div>
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col-sm-4 fw-semibold">Offshore Start Date</div>
+                        <div class="col-sm-8">
+                            @Model.OffShoreStartDate.ToString("dd-MMM-yyyy")
+                        </div>
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col-sm-4 fw-semibold">Offshore End Date</div>
+                        <div class="col-sm-8">
+                            @Model.OffShoreEndDate.ToString("dd-MMM-yyyy")
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="card-footer d-flex gap-2">
+                    <a asp-action="Index"
+                       class="btn btn-outline-danger">
+                        Back
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
